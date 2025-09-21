@@ -24,6 +24,3 @@ This repository contains the frontend app only — a simple, fast, and type-safe
 - **CSS** (vanilla / scoped styles)
 - `localStorage` for simple persistence
 
----
-
-## 📁 Project structure (example)
